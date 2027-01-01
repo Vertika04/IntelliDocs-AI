@@ -1,0 +1,26 @@
+# Web app
+streamlit>=1.40
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+requests>=2.31
+pydantic>=2.5
+# Security
+bcrypt>=4.1
+# Document processing
+pypdf>=4.0
+python-docx>=1.1
+python-pptx>=0.6.23
+beautifulsoup4>=4.12
+youtube-transcript-api>=0.6.2
+# RAG
+numpy>=1.26
+faiss-cpu>=1.8
+# PDF export (uharfbuzz = correct shaping for Indian scripts)
+fpdf2>=2.7.9
+uharfbuzz>=0.39
+# Optional OCR for scanned PDFs (also needs the Tesseract program installed):
+# pytesseract>=0.3.10
+# pypdfium2>=4.30
+# Tests: pytest is optional, `python -m unittest` works too
+# pytest>=8
